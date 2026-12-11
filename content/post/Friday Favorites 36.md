@@ -2,7 +2,7 @@
 layout: post
 title: Friday Favorites 36
 subtitle: 10 interesting things I'm recommending this week
-date: 2026-12-11
+date: 2026-12-10
 image:
 tags:
   - fridayfavorites
