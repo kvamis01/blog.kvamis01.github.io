@@ -16,7 +16,7 @@ tags:
 draft: false
 ---
 Happy Friday,
-
+ 
 [Cue the music](https://www.youtube.com/watch?v=yjmIkp0lFJo), brew that pot. It hasn’t snowed in Minnesota yet and I YEARN to be so cold when I go outside I can’t think of anything except how cold it is. Bliss.
 
 Here are 10 things I found interesting this week:
